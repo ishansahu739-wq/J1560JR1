@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Results - Career Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html" style="color: white; text-decoration: none;"><span>✦</span> Career Compass</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="games.html">Fun Zone</a></li>
+                    <li><a href="parent.html">Parents</a></li>
+                    <li id="nav-auth"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <div id="result-content">
+            <div class="result-header">
+                <p style="color: var(--text-secondary); margin-bottom: 10px;">Based on your interests, we recommend:</p>
+                <h1 id="stream-title" style="color: var(--primary); font-size: 4rem; margin-bottom: 20px;">Loading...
+                </h1>
+                <p id="stream-desc" style="max-width: 700px; margin: 0 auto 30px; font-size: 1.2rem;">...</p>
+                <div id="stream-subjects"></div>
+            </div>
+
+            <!-- INNOVATION: Detailed Report -->
+            <div id="detailed-report-container" style="margin-top: 40px;">
+                <!-- Injected by JS -->
+            </div>
+
+            <!-- INNOVATION: Career Roadmap -->
+            <div style="margin-top: 60px;">
+                <h2 class="text-center mb-4">Your Career Roadmap 🚀</h2>
+                <div class="timeline" id="roadmap-timeline">
+                    <!-- Timeline injected by JS -->
+                </div>
+            </div>
+
+            <!-- NEW: Time Table -->
+            <div id="timetable-container"
+                style="margin-top: 60px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                <!-- Time table injected here -->
+            </div>
+
+            <div style="margin-top: 80px;">
+                <h2 class="text-center mb-4">Role Models in this Field</h2>
+                <div class="card-grid" id="role-models-grid">
+                    <!-- Role models injected here -->
+                </div>
+            </div>
+
+            <div class="text-center" style="margin: 60px 0;">
+                <a href="quiz.html" class="btn btn-outline">Retake Quiz</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interest Quiz - Career Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html" style="color: white; text-decoration: none;"><span>✦</span> Career Compass</a>
+                </div>
+                <ul class="nav-links">
+                    <li id="nav-auth"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="quiz-container" id="quiz-container">
+            <div class="text-center mb-4">
+                <h2>Discover Your Path</h2>
+                <p style="color: var(--text-secondary);">Answer honestly to get the best recommendation.</p>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <div class="question-card text-center" id="question-box">
+                <!-- Question injected here -->
+                <p>Loading question...</p>
+            </div>
+        </div>
+
+        <!-- Result Container (Hidden by default) -->
+        <div id="quiz-result-container" class="hidden" style="max-width: 800px; margin: 60px auto; text-align: center;">
+            <!-- Injected by JS -->
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

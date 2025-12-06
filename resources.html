@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - Career Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html" style="color: white; text-decoration: none;"><span>✦</span> Career Compass</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="resources.html" class="active">Resources</a></li>
+                    <li><a href="games.html">Fun Zone</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li id="nav-auth"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <div class="text-center mb-4">
+            <h1>Learning <span style="color: var(--primary);">Resources</span></h1>
+            <p style="color: var(--text-secondary);">Curated content to boost your skills and knowledge.</p>
+        </div>
+
+        <section class="mb-4">
+            <h2 class="mb-4">Vocational Bootcamps 🛠️</h2>
+            <div class="card-grid" id="bootcamps-grid">
+                <!-- Injected by JS -->
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="mb-4">Top YouTube Channels 📺</h2>
+            <div class="card-grid" id="youtube-grid">
+                <!-- Injected by JS -->
+            </div>
+        </section>
+
+        <section class="mb-4">
+            <h2 class="mb-4">Download Notes 📝</h2>
+            <div class="card" style="background: var(--surface);">
+                <ul class="history-list" id="notes-list">
+                    <!-- Injected by JS -->
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

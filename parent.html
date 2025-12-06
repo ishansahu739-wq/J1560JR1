@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent Dashboard - Career Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html" style="color: white; text-decoration: none;"><span>✦</span> Career Compass</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="parent.html" class="active">Parent Dashboard</a></li>
+                    <li id="nav-auth"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <h1 class="mb-4">Parent Dashboard</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 40px;">Monitor your child's progress, strengths, and
+            personality development.</p>
+
+        <div id="parent-content">
+            <!-- Injected by JS -->
+            <div class="card text-center">
+                <p>Please login to view your child's report.</p>
+                <a href="auth.html" class="btn btn-primary mt-4">Login</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

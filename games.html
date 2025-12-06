@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Zone - Career Compass</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html" style="color: white; text-decoration: none;"><span>✦</span> Career Compass</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html" class="active">Fun Zone</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li id="nav-auth"></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <h1 class="text-center mb-4">Fun Zone 🎮</h1>
+        <p class="text-center" style="color: var(--text-secondary); margin-bottom: 60px;">Learn through games and
+            explore hobbies.</p>
+
+        <!-- Hobby Mapping Section -->
+        <section class="mb-4">
+            <h2 class="mb-4">🎨 Hobby Mapping</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">Select a hobby to see related career paths.
+            </p>
+            <div id="hobby-tags" class="mb-4">
+                <!-- Injected by JS -->
+            </div>
+            <div id="hobby-results" class="card hidden">
+                <!-- Results injected here -->
+            </div>
+        </section>
+
+        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 60px 0;">
+
+        <!-- Mini Games Section -->
+        <section>
+            <h2 class="mb-4">🧠 Brain Teasers & Quizzes</h2>
+            <div class="card-grid">
+                <div class="card" onclick="startGame('pcm')" style="cursor: pointer;">
+                    <h3>📐 PCM Logic Quiz</h3>
+                    <p>Test your math and logic skills.</p>
+                </div>
+                <div class="card" onclick="startGame('pcb')" style="cursor: pointer;">
+                    <h3>🧬 PCB BioFacts</h3>
+                    <p>How well do you know biology?</p>
+                </div>
+                <div class="card" onclick="startGame('commerce')" style="cursor: pointer;">
+                    <h3>💰 Budgeting Game</h3>
+                    <p>Manage money like a pro.</p>
+                </div>
+                <div class="card" onclick="startGame('gk')" style="cursor: pointer; border-color: var(--secondary);">
+                    <h3>🌍 GK & Tech Quiz</h3>
+                    <p>Test your general knowledge.</p>
+                </div>
+                <div class="card" onclick="startGame('personality')"
+                    style="cursor: pointer; border-color: var(--secondary);">
+                    <h3>😎 Personality Quiz</h3>
+                    <p>What's your learning style?</p>
+                </div>
+            </div>
+
+            <div id="game-area" class="hidden mt-4">
+                <!-- Game injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
